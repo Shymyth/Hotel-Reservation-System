@@ -46,5 +46,4 @@ A Java-based Hotel Reservation System designed to manage room bookings, customer
 
 ---
 
-## 📂 Project Structure
 
